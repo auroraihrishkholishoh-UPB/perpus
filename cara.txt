@@ -1,0 +1,10 @@
+1. extract file ke windows c atau local c lalu pilih xampp dan ke file htdocs dan extract disitu
+2. kalo sudah buka xampp
+3. klik apache dan MySQL start ( pokoknya 2 dari atas )
+4. lalu di bagian MySQL di klik bagian admin maka otomatis langsung ke buka database
+5. atau kalo ga kebuka, buka chrome tulis localhost/phpMyAdmin nanti lgsg kebuka
+6. lalu klik baru
+7. tulis nama databasenya perpustakaan dan bahasanya utf8mb-generan-ci lalu create atau buat
+8. lalu klik import yg ada diatas
+9. lalu choosee file dan pilih di file extract tadi ada file perpustakaan dengan jenis file sql lalu klik
+10. dan scroll kebawah ada tulisan go atau kirim dan diklik ditunggu ja sampe selesai install databsenya, dan kalua sudah oke maka buka di chrome dan tulis localhost/perpus maka langsung kebuka.
